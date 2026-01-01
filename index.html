@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAytekinWeb - Web Tasarım ve Geliştirme Uzmanları</title>
+    <meta name="description" content="Profesyonel web tasarım ve geliştirme hizmetleri. E-ticaret, kurumsal siteler, bloglar ve daha fazlası için bizimle iletişime geçin.">
+    <meta name="keywords" content="web tasarım, web geliştirme, e-ticaret, kurumsal site, blog tasarımı">
+    <meta name="author" content="MAytekinWeb">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Menüsü -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="#home">MAytekinWeb</a></h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-home"></i> Ana Sayfa</a></li>
+                        <li><a href="#about"><i class="fas fa-info-circle"></i> Hakkımızda</a></li>
+                        <li><a href="#services"><i class="fas fa-concierge-bell"></i> Hizmetler</a></li>
+                        <li><a href="#reviews"><i class="fas fa-comments"></i> Referanslar</a></li>
+                        <li><a href="#contact"><i class="fas fa-phone-alt"></i> İletişim</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ana Sayfa Bölümü -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>MAytekinWeb</h1>
+            <p class="slogan">Dijital Varlığınızı Güçlendirmek İçin Buradayız</p>
+            <div class="hero-slider">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Modern Web Tasarımı">
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Responsive Tasarım">
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=580&q=80" alt="Profesyonel Çözümler">
+                </div>
+                <div class="slider-controls">
+                    <button class="prev-btn" onclick="prevSlide()"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn" onclick="nextSlide()"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">İletişime Geçin <i class="fas fa-paper-plane"></i></a>
+                <a href="#services" class="btn btn-secondary">Hizmetlerimiz <i class="fas fa-cogs"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hakkımızda Bölümü -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2>Hakkımızda</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Web Tasarım ve Geliştirme Uzmanları</h3>
+                        <p>MAytekinWeb olarak, dijital dünyada başarılı bir varlık oluşturmak isteyen bireysel ve kurumsal müşterilerimize özgün, kullanıcı dostu ve etkili web çözümleri sunuyoruz. 5 yıldır edindiğimiz deneyimle, her projeye benzersiz bir değer katıyoruz.</p>
+                        <p>Teknoloji trendlerini yakından takip eden, yeniliklere açık ve deneyimli ekibimizle, projelerinizi sadece bir websitesi olmanın ötesine taşıyoruz. Dijital hedeflerinize ulaşmanız için stratejik çözümler geliştiriyoruz.</p>
+                        <p>Her projeye farklı bir bakış açısı getirerek, markanızın güçlü yönlerini ön plana çıkaracak tasarımlar oluşturuyoruz. Müşteri memnuniyetini en üst düzeyde tutmayı ilke edinmiş, kaliteli ve sürdürülebilir çözümler sunuyoruz.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <i class="fas fa-project-diagram"></i>
+                                <h4>11+</h4>
+                                <p>Tamamlanan Proje</p>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-award"></i>
+                                <h4>5</h4>
+                                <p>Sertifika</p>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-rocket"></i>
+                                <h4>5 Yıllık</h4>
+                                <p>Deneyim</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Web Geliştirme">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hizmetler Bölümü -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2>Hizmetlerimiz</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>E-Ticaret Siteleri</h3>
+                        <div class="price">28.000₺</div>
+                        <p>Markanızı güvenilir, kullanıcı dostu ve modern bir e-ticaret platformuna dönüştürün. Entegre ödeme sistemleri, kargo takibi ve stok yönetimi ile satışlarınızı artırın.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Responsive Tasarım</span>
+                            <span><i class="fas fa-check"></i> SSL Güvenliği</span>
+                            <span><i class="fas fa-check"></i> SEO Uyumlu</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="ecommerce">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Kurumsal Web Siteleri</h3>
+                        <div class="price">20.000₺</div>
+                        <p>Kurumsal kimliğinizi yansıtan, güven veren ve profesyonel bir web sitesi ile hedef kitlenize güçlü bir şekilde ulaşın.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Marka Kimliği</span>
+                            <span><i class="fas fa-check"></i> CMS Entegre</span>
+                            <span><i class="fas fa-check"></i> Hızlı Yükleme</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="corporate">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                        <h3>Blog Siteleri</h3>
+                        <div class="price">10.000₺</div>
+                        <p>İçerik üretmeyi sevdiren, SEO dostu ve kullanıcı odaklı blog siteleri ile dijital varlığınızı güçlendirin.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> SEO Dostu</span>
+                            <span><i class="fas fa-check"></i> Sosyal Medya Entegre</span>
+                            <span><i class="fas fa-check"></i> Yazar Panelli</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="blog">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3>Haber Siteleri</h3>
+                        <div class="price">16.000₺</div>
+                        <p>Okuyucuyu etkileyen, hızlı ve etkileşimli haber platformları ile içeriklerinizi geniş kitlelere ulaştırın.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Kategori Sistemi</span>
+                            <span><i class="fas fa-check"></i> Yazar Panelli</span>
+                            <span><i class="fas fa-check"></i> Yorum Sistemi</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="news">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-portrait"></i>
+                        </div>
+                        <h3>Portfolyo Siteleri</h3>
+                        <div class="price">12.000₺</div>
+                        <p>Yeteneklerinizi ve eserlerinizi etkileyici bir şekilde sergileyebileceğiniz, görsel açıdan etkileyici portfolyo siteleri.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Görsel Odaklı</span>
+                            <span><i class="fas fa-check"></i> Responsive</span>
+                            <span><i class="fas fa-check"></i> Galeri Sistemi</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="portfolio">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Bakım & Onarım</h3>
+                        <div class="price">Aylık 2.000₺</div>
+                        <p>Web sitenizin sürekli çalışır durumda kalmasını sağlayarak, teknik destek ve güncelleme hizmetleriyle güvenli bir dijital varlık oluşturun.</p>
+                        <div class="service-features">
+                            <span><i class="fas fa-check"></i> Güvenlik Güncellemeleri</span>
+                            <span><i class="fas fa-check"></i> Yedekleme</span>
+                            <span><i class="fas fa-check"></i> 7/24 Destek</span>
+                        </div>
+                        <a href="#service-details" class="service-detail-btn" data-service="maintenance">Detaylı Bilgi <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hizmet Detayları Modal -->
+        <div class="service-modal" id="service-details">
+            <div class="modal-content">
+                <span class="close-modal" id="closeModal">&times;</span>
+                <div class="modal-body">
+                    <h3 id="modal-title">Hizmet Detayı</h3>
+                    <div class="modal-service-image">
+                        <img id="modal-image" src="" alt="Hizmet Görseli">
+                    </div>
+                    <div id="modal-description">
+                        <p>Hizmet detayları burada yer alacak.</p>
+                    </div>
+                    <div class="modal-features">
+                        <h4>Özellikler:</h4>
+                        <ul id="modal-features-list">
+                            <li>Responsive Tasarım</li>
+                            <li>SEO Uyumlu</li>
+                            <li>7/24 Destek</li>
+                        </ul>
+                    </div>
+                    <div class="modal-process">
+                        <h4>Çalışma Süreci:</h4>
+                        <ul id="modal-process-list">
+                            <li>Analiz ve Planlama</li>
+                            <li>Tasarım ve Geliştirme</li>
+                            <li>Test ve Yayın</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Bölümü -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>MAytekinWeb</h3>
+                    <p>Profesyonel web çözümleriyle hedeflerinize ulaşmanızı sağlıyoruz. 5 yıllık deneyimimizle, modern ve etkileyici web siteleri geliştiriyoruz.</p>
+                    <div class="social-icons">
+                        <a href="https://wa.me/905014951609" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:maytekinim23@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                        <a href="#"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                    
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Hizmetler</h4>
+                        <ul>
+                            <li><a href="#services"><i class="fas fa-arrow-right"></i> E-Ticaret Siteleri</a></li>
+                            <li><a href="#services"><i class="fas fa-arrow-right"></i> Kurumsal Siteler</a></li>
+                            <li><a href="#services"><i class="fas fa-arrow-right"></i> Blog Siteleri</a></li>
+                            <li><a href="#services"><i class="fas fa-arrow-right"></i> Haber Siteleri</a></li>
+                            <li><a href="#services"><i class="fas fa-arrow-right"></i> Portfolyo Siteleri</a></li>
+                        </ul>
+                    </div>
+                        
+                    <div class="footer-column">
+                        <h4>Hızlı Bağlantılar</h4>
+                        <ul>
+                            <li><a href="#home"><i class="fas fa-home"></i> Ana Sayfa</a></li>
+                            <li><a href="#about"><i class="fas fa-info-circle"></i> Hakkımızda</a></li>
+                            <li><a href="#services"><i class="fas fa-cogs"></i> Hizmetler</a></li>
+                            <li><a href="#gallery"><i class="fas fa-images"></i> Galeri</a></li>
+                            <li><a href="#contact"><i class="fas fa-phone-alt"></i> İletişim</a></li>
+                        </ul>
+                    </div>
+                        
+                    <div class="footer-column">
+                        <h4>İletişim Bilgileri</h4>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Elazığ, Türkiye</a></li>
+                            <li><a href="tel:+905014951609"><i class="fas fa-phone"></i> +90 501 495 1609</a></li>
+                            <li><a href="mailto:maytekinim23@gmail.com"><i class="fas fa-envelope"></i> maytekinim23@gmail.com</a></li>
+                            <li><a href="#"><i class="fas fa-clock"></i> 7/24 Hizmet</a></li>
+                        </ul>
+                    </div>
+                </div>
+                    
+                <div class="footer-bottom">
+                    <p>&copy; 2025 MAytekinWeb. Tüm hakları saklıdır. | Elazığ, Türkiye'den web çözümleri</p>
+                </div>
+            </div>
+        </footer>
+        
+        <!-- Geri Dön Butonu -->
+        <button class="scroll-top" id="scrollToTop" title="Yukarı Dön">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+        
+        <!-- AI Chat Sistemi -->
+        <div class="chat-toggle" id="chatToggle">
+            <i class="fas fa-robot"></i>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-header">
+                <h4>MAytekinWeb AI Asistan</h4>
+                <span class="chat-close" id="chatClose">&times;</span>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <i class="fas fa-robot"></i> Merhaba! MAytekinWeb AI asistanı olarak buradayım. Sitemizle ilgili her türlü soruyu sorabilirsiniz.
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Merhaba, size nasıl yardımcı olabilirim?">
+                <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+
+        <!-- Blog/Duyuru Bölümü -->
+        <section class="blog" id="blog">
+            <div class="container">
+                <h2>Son Blog Yazılarımız</h2>
+                <div class="blog-grid">
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Blog Görseli">
+                        </div>
+                        <div class="blog-content">
+                            <h3>Web Tasarımında Yeni Trendler 2026</h3>
+                            <p class="blog-date">15 Ocak 2026</p>
+                            <p>Web tasarım dünyasında bu yılın en popüler trendlerini ve kullanıcı deneyimini artıran yeni teknikleri inceledik...</p>
+                            <a href="#" class="read-more">Devamını Oku <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Blog Görseli">
+                        </div>
+                        <div class="blog-content">
+                            <h3>SEO İçin En Etkili Yöntemler</h3>
+                            <p class="blog-date">10 Ocak 2026</p>
+                            <p>Arama motorlarında üst sıralarda yer almak için uygulamanız gereken en etkili SEO tekniklerini derledik...</p>
+                            <a href="#" class="read-more">Devamını Oku <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=580&q=80" alt="Blog Görseli">
+                        </div>
+                        <div class="blog-content">
+                            <h3>E-Ticaret Siteleri İçin Güvenlik Tavsiyeleri</h3>
+                            <p class="blog-date">5 Ocak 2026</p>
+                            <p>Müşteri verilerini korumanın ve güvenli alışveriş deneyimi sunmanın en iyi yollarını paylaştık...</p>
+                            <a href="#" class="read-more">Devamını Oku <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Referanslar Bölümü -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2>Müşteri Yorumları</h2>
+                <div class="reviews-slider">
+                    <div class="review-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Müşteri">
+                        <h3>Mehmet Can</h3>
+                        <p>"MAytekinWeb ekibi sayesinde e-ticaret sitemi tamamen yeniledik. Satışlarımıza ciddi bir artış sağlandı. Profesyonel ve hızlı destek verdiler."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Müşteri">
+                        <h3>Ayşe Yılmaz</h3>
+                        <p>"Kurumsal web sitemiz MAytekinWeb sayesinde tamamen değişti. Markamızın kimliğini yansıtan, profesyonel bir görünüm kazandı."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Müşteri">
+                        <h3>Fatma Kaya</h3>
+                        <p>"Blog sitem için hazırlanan arayüz çok kullanıcı dostu. SEO açısından da çok iyi optimize edilmiş. Kullanımı çok kolay."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İletişim Bölümü -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2>İletişim</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adres</h4>
+                                <p>Elazığ, Türkiye</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>05014951609</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>maytekinim23@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Çalışma Saatleri</h4>
+                                <p>7/24 Hizmet Veriyoruz</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Adınız</label>
+                                <input type="text" id="name" name="name" required placeholder="Adınızı giriniz">
+                            </div>
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                                <input type="email" id="email" name="email" required placeholder="Email adresinizi giriniz">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone"></i> Telefon</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Telefon numaranızı giriniz">
+                            </div>
+                            <div class="form-group">
+                                <label for="message"><i class="fas fa-comment"></i> Mesajınız</label>
+                                <textarea id="message" name="message" required placeholder="Mesajınızı buraya yazınız"></textarea>
+                            </div>
+                            <button type="submit">Mesaj Gönder <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
